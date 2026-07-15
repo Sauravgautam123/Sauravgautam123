@@ -1,284 +1,180 @@
 <div align="center">
 
-# 👋 Hi, I'm Saurav Kumar
+# 👋 Hi, I'm **Saurav Kumar**
 
-### 🚀 BSS/OSS Developer | Java | Spring Boot | React.js | Telecom Billing & CRM
+### 🚀 BSS/OSS Developer • Java • Spring Boot • React.js • Telecom Billing
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Java+Developer;Spring+Boot+Developer;React.js+Developer;BSS%2FOSS+Engineer;Telecom+Billing+%26+CRM;Microservices+Developer;5G+Core+Network+Engineer;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Java+Developer;Spring+Boot+Developer;React.js+Developer;BSS%2FOSS+Engineer;Telecom+Billing+Expert;Microservices+Developer;Always+Learning+New+Technologies"/>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=Sauravgautam123&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-
-<img src="https://img.shields.io/github/followers/Sauravgautam123?style=for-the-badge&logo=github"/>
-
-<img src="https://img.shields.io/github/stars/Sauravgautam123?style=for-the-badge&logo=github"/>
+<img src="https://komarev.com/ghpvc/?username=Sauravgautam123&label=Visitors&style=for-the-badge&color=0ea5e9"/>
 
 </div>
 
 ---
 
-# 💫 About Me
+# ✨ About Me
 
-🚀 BSS/OSS Developer & Integrator with **2.5+ years** of experience
+<table>
+<tr>
+<td width="60%">
 
-📡 Experienced in **Telecom Billing, CRM & 4G/5G Core Networks**
+### 💼 Professional
 
-💻 Passionate about building scalable backend applications using **Java & Spring Boot**
+- 🚀 2.5+ Years of Experience
+- 📡 BSS/OSS Developer & Integrator
+- ☁ Telecom CRM & Billing Solutions
+- ⚙ Java • Spring Boot • React.js
+- 🗄 MySQL • MongoDB
+- 🌍 4G/5G Core Networks
+- 🤖 AI-Assisted Development
 
-🌐 Frontend development with **React.js**
+### 🎯 Currently Learning
 
-⚙ REST APIs | Microservices | MySQL | MongoDB
+- Docker
+- Kubernetes
+- AWS
+- System Design
 
-🤖 AI Assisted Development using
+</td>
 
-- ChatGPT
-- Claude AI
-- GitHub Copilot
-- Cursor AI
+<td>
 
-🌍 Worked **6 Months Onsite in Nauru** for a nationwide Telecom Deployment.
+<img src="https://github-readme-stats.vercel.app/api?username=Sauravgautam123&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-🏆 **Neotel Nauru Awardee** for Outstanding Performance.
+</td>
+
+</tr>
+</table>
 
 ---
 
-# 🚀 Current Focus
+# 🛠 Tech Stack
 
-- 🔥 Spring Boot Microservices
-- ☁ Docker & Cloud
-- ⚛ React.js
-- 🤖 AI Automation
-- 📡 Telecom Billing Solutions
-- 🏗 Enterprise Software Architecture
+<div align="center">
 
----
-
-# 💻 Tech Stack
-
-## Languages
-
-<p align="center">
+### Languages
 
 <img src="https://skillicons.dev/icons?i=java,python,javascript,html,css"/>
 
-</p>
-
-## Frameworks
-
-<p align="center">
+### Frameworks
 
 <img src="https://skillicons.dev/icons?i=spring,react"/>
 
-</p>
-
-## Database
-
-<p align="center">
+### Database
 
 <img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
 
-</p>
+### Tools
 
-## Tools
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,eclipse"/>
 
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,eclipse,postman"/>
-
-</p>
+</div>
 
 ---
 
-# 📊 GitHub Statistics
+# 📊 GitHub Analytics
 
-<p align="center">
+<div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sauravgautam123&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sauravgautam123&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sauravgautam123&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sauravgautam123&layout=compact&theme=tokyonight&hide_border=true"/>
 
-</p>
+</div>
 
 ---
 
-# 🔥 GitHub Streak
+# 🔥 Contribution Streak
 
-<p align="center">
+<div align="center">
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sauravgautam123&theme=tokyonight&hide_border=true"/>
 
-</p>
+</div>
 
 ---
 
 # 📈 Contribution Graph
 
-<p align="center">
+<div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sauravgautam123&theme=tokyo-night"/>
 
-</p>
+</div>
 
 ---
 
-# 🏆 GitHub Trophies
+# 🏆 Achievements
 
-<p align="center">
+<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Sauravgautam123&theme=onedark&column=4&margin-w=15&margin-h=15"/>
+🏅 Neotel Nauru Awardee
 
-</p>
+🌍 6-Month Onsite Telecom Deployment
 
----
+📡 4G/5G Core Integration
 
-# 📱 Telecom Expertise
+🚀 Enterprise Telecom Billing Solutions
 
-✅ BSS/OSS
+⚡ Java Spring Boot Microservices
 
-✅ CRM
-
-✅ Billing Systems
-
-✅ Customer Provisioning
-
-✅ REST APIs
-
-✅ Microservices
-
-✅ Spring Boot
-
-✅ Java Backend
-
-✅ MySQL
-
-✅ MongoDB
-
-✅ KPI Testing
-
-✅ PCF
-
-✅ CHF
-
-✅ Routing Optimization
-
-✅ 4G Core
-
-✅ 5G Core
-
-✅ Linux
+</div>
 
 ---
 
 # 🚀 Featured Projects
 
-### 📱 Telecom CRM
-
-Enterprise CRM Solution built using Java Spring Boot.
-
----
-
-### 💳 Telecom Billing System
-
-Automated Invoice Generation
-
-Customer Billing
-
-Payment Processing
-
-Billing Cycles
+| Project | Description |
+|---------|-------------|
+| 💳 Telecom Billing System | Invoice generation, billing cycles, customer management |
+| 📱 CRM Platform | Telecom customer lifecycle management |
+| 🌐 React Dashboard | Modern analytics dashboard |
+| 📡 BSS/OSS Integration | API integration and provisioning |
+| ⚙ Spring Boot APIs | RESTful enterprise backend services |
 
 ---
 
-### ⚙ Billing Dashboard
+# 💡 Core Skills
 
-Modern React.js Dashboard
+<div align="center">
 
-Analytics
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk)
 
-Reports
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring)
 
-Customer Management
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react)
 
----
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
 
-### 🌐 BSS/OSS Integration
+![REST API](https://img.shields.io/badge/REST_API-0EA5E9?style=for-the-badge)
 
-Network Provisioning
+![Microservices](https://img.shields.io/badge/Microservices-8B5CF6?style=for-the-badge)
 
-Customer Activation
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
 
-SIM Management
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
 
-API Integration
-
----
-
-### 📡 5G Core Deployment
-
-PCF
-
-CHF
-
-Routing Optimization
-
-Deployment
-
-Testing
-
-Integration
-
----
-
-# 🧠 Skills
-
-| Backend | Frontend | Database | DevOps |
-|---------|-----------|-----------|---------|
-| Java | React.js | MySQL | Docker |
-| Spring Boot | HTML | MongoDB | Linux |
-| REST APIs | CSS | JPA | Git |
-
----
-
-# 🏅 Achievements
-
-🏆 Neotel Nauru Awardee
-
-🌍 Successfully deployed BSS platform in Nauru
-
-📡 Worked on 4G/5G Telecom Projects
-
-⚡ Built Enterprise Billing Systems
-
-🚀 Developed Production-ready Spring Boot APIs
+</div>
 
 ---
 
 # 🌐 Connect With Me
 
-<p align="center">
+<div align="center">
 
 <a href="mailto:saurav2001gautam@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://linkedin.com/in/saurav-kumar-1b7416208">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="https://github.com/Sauravgautam123">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
-
-</p>
-
----
-
-# 💡 Quote
-
-<div align="center">
-
-> **"First, solve the problem. Then, write the code." – John Johnson**
 
 </div>
 
@@ -286,10 +182,10 @@ Integration
 
 <div align="center">
 
-## ⭐ Thanks for visiting my profile!
+> **"Building scalable telecom solutions with clean code, modern architecture, and continuous learning."**
 
-### If you like my work, consider ⭐ starring my repositories.
+⭐ **Thanks for visiting my profile!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0f172a,50:1e293b,100:38bdf8&section=footer"/>
 
 </div>
