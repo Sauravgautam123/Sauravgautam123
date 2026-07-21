@@ -2,7 +2,7 @@
 
 # Hi 👋 I'm Saurav Kumar
 
-### Senior Java Backend Developer • BSS/OSS • Telecom Billing • Spring Boot • React.js
+### Full Stack developer • BSS/OSS • Telecom Billing • Spring Boot • React.js
 
 Building scalable telecom platforms, enterprise billing systems, and cloud-ready backend applications.
 
